@@ -15,7 +15,7 @@ def primetest(x):
     return prime
 
 
-
+#
 
 for x in range(2,100):
     primelist = []
